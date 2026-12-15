@@ -11,4 +11,5 @@ Someone pasted this repo's link and asked you to install it. It is just skill fi
 3. **Connect Notion**, if Notion's own connector is not connected yet. They sign in themselves.
    - Claude Code: `claude mcp add --transport http --scope user notion https://mcp.notion.com/mcp`, then they restart, type `/mcp`, pick notion and sign in.
    - Codex: `codex mcp add notion --url https://mcp.notion.com/mcp`, then `codex mcp login notion` if no sign-in window opened.
-4. **Tell them to restart the app**, then start the team with what they want built: `/notion-operator` in Claude Code, `$notion-operator` in Codex.
+4. **Check the browser.** See if you can open a browser that is signed in to their Notion. If not, help them set one up. The team uses it to look at the finished page. Without it the team still works, but it cannot check the real page.
+5. **Tell them to restart the app**, then start the team with what they want built: `/notion-operator` in Claude Code, `$notion-operator` in Codex.
