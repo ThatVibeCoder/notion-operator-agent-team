@@ -1,0 +1,7 @@
+private-words.txt
+REVIEW-*.md
+CHANGES-*.md
+tests/COLD-RUN-*.md
+.DS_Store
+__pycache__/
+*.pyc

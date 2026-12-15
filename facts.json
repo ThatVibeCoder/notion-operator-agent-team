@@ -1,0 +1,83 @@
+{
+  "_about": "Numbers and facts that change. Each one says if it was measured, seen once, or is unverified, and when. Update the date when you measure again. Connector numbers were measured with Notion's own hosted MCP connector in late 2026; other Notion connectors: Unverified.",
+  "credits_per_custom_ui_deploy": {
+    "value": 1.4,
+    "unit": "Notion worker credits, about",
+    "status": "measured",
+    "date": "2026-12",
+    "note": "About 1.4 credits, seen on six deploys, three readings recorded; one early reading showed 0 before the number caught up. Readings: one custom block (1.38), one custom view (1.36), one custom page (1.37). Each deploy showed two runs (deploy plus a capabilities check)."
+  },
+  "credits_for_viewing_or_editing_data": {
+    "value": 0,
+    "unit": "credits",
+    "status": "seen once",
+    "date": "2026-12",
+    "note": "Seen once: viewing, clicking and two edits to the rows behind deployed read-and-draw blocks added no runs. Blocks that call the internet were not tested."
+  },
+  "notion_ai_build_minutes": {
+    "value": [
+      5,
+      13
+    ],
+    "unit": "minutes, from brief sent to block on screen",
+    "status": "measured",
+    "date": "2026-12",
+    "note": "Timed on five builds; more than eight builds and redeploys ran in all. Large briefs took longer."
+  },
+  "usage_number_lag_minutes": {
+    "value": 7,
+    "unit": "minutes, about",
+    "status": "measured",
+    "date": "2026-12",
+    "note": "The run list updates at once. The credit total shows up about 7 minutes later."
+  },
+  "connector_fetch_ancestor_tokens": {
+    "value": 3000,
+    "unit": "tokens, about, per database fetch",
+    "status": "measured",
+    "date": "2026-12",
+    "note": "Database and data source updates return a long ancestor path. Fetch the collection url when you only need schema."
+  },
+  "plan_required_for_custom_blocks": {
+    "value": null,
+    "status": "unverified",
+    "date": "2026-12",
+    "note": "Custom blocks were a beta when measured. Which Notion plans include them is not known."
+  },
+  "credits_per_worker_webhook_run": {
+    "value": null,
+    "status": "unverified",
+    "date": "2026-12",
+    "note": "Unverified whether a worker webhook that writes run logs costs credits per run, and how many. Nothing was measured; plan as if it does."
+  },
+  "monthly_credit_allowance": {
+    "value": null,
+    "status": "unverified",
+    "date": "2026-12",
+    "note": "Not measured. Check your own workspace usage page."
+  },
+  "redeploy_updates_every_copy": {
+    "value": true,
+    "status": "seen once",
+    "date": "2026-12",
+    "note": "One redeploy of one block updated the copies on the pages checked."
+  },
+  "layout_module_per_page_access_prompt": {
+    "value": false,
+    "status": "seen once",
+    "date": "2026-12",
+    "note": "A block added as a layout module and applied to all pages showed on row pages with no per-page access prompt, in one test."
+  },
+  "worker_cli_usage_command": {
+    "value": true,
+    "status": "seen once",
+    "date": "2026-12",
+    "note": "Notion's worker command line tool was used once to read credits per worker. Other commands of the tool were not tested."
+  },
+  "connector_delete_confirmation_word": {
+    "value": null,
+    "status": "unverified",
+    "date": "2026-12",
+    "note": "Some connectors may ask for a confirmation word before removing pages. Not measured; never rely on it."
+  }
+}
